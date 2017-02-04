@@ -1,5 +1,5 @@
 # Pre-requisites
-You need two sets of GIS files, the roads files must contain the roads as line segments only, the other files must contain the points you want to calculate the index. 
+You need two sets of GIS files, the roads files must contain the roads as line segments or polygons only, the other files must contain the points you want to calculate the index. 
 
 # Building and running
 For now all you need to do is contained inside the README file and the run.sh script, I hope the use is sufficiently straightforward for an average linux user.
